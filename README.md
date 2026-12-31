@@ -5,7 +5,7 @@ Software Developer | Systems Analyst
 </h3>
 
 <p align="center">
-Angular · Node.js · JavaScript · Java · C · C++<br>
+Java · JavaScript · C · C++ · C# · Node.js · Linux · Android · Angular<br>
 4+ years in Technology R&D
 </p>
 
@@ -26,8 +26,10 @@ Angular · Node.js · JavaScript · Java · C · C++<br>
 ## 👨‍💻 Sobre mim
 
 Sou **Software Developer e Systems Analyst** com mais de quatro anos de experiência em **Pesquisa & Desenvolvimento (P&D)** de soluções e produtos destinados à América Latina. 
+
 Atuação profissional em Java, JavaScript, Node.js e Angular, 
 análise de requisitos, qualidade de software, investigação de falhas e automação com ferramentas Android e Linux. Conhecimentos em Python, APIs REST, SQL, Spring Boot, PostgreSQL e Docker. 
+
 Formação complementar em inteligência artificial generativa, RAG, LLMs, busca semântica e agentes com LangChain e LangGraph.
 
 🌐 Conheça minha trajetória completa no meu:
