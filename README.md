@@ -5,7 +5,7 @@ Software Developer | Systems Analyst
 </h3>
 
 <p align="center">
-Angular · Node.js · JavaScript · Java · C · C++<br>
+Java · JavaScript · C · C++ · C# · Node.js · Linux · Android · Angular<br>
 4+ years in Technology R&D
 </p>
 
@@ -25,16 +25,12 @@ Angular · Node.js · JavaScript · Java · C · C++<br>
 
 ## 👨‍💻 Sobre mim
 
-Sou **Software Developer e Systems Analyst** com mais de 4 anos de experiência
-em ambientes de **Pesquisa & Desenvolvimento (P&D)**.
+Sou **Software Developer e Systems Analyst** com mais de quatro anos de experiência em **Pesquisa & Desenvolvimento (P&D)** de soluções e produtos destinados à América Latina. 
 
-Ao longo da minha trajetória profissional, atuei com desenvolvimento de software,
-ecossistema Android, análise e investigação de problemas através de logs,
-automação, conectividade, homologação de novas tecnologias e validação de
-funcionalidades para dispositivos destinados ao mercado da América Latina.
+Atuação profissional em Java, JavaScript, Node.js e Angular, 
+análise de requisitos, qualidade de software, investigação de falhas e automação com ferramentas Android e Linux. Conhecimentos em Python, APIs REST, SQL, Spring Boot, PostgreSQL e Docker. 
 
-Também venho aprofundando meus conhecimentos em desenvolvimento backend,
-Java, Spring Boot, algoritmos e estruturas de dados.
+Formação complementar em inteligência artificial generativa, RAG, LLMs, busca semântica e agentes com LangChain e LangGraph.
 
 🌐 Conheça minha trajetória completa no meu:
 
@@ -47,7 +43,7 @@ Java, Spring Boot, algoritmos e estruturas de dados.
 ### Linguagens
 
 <p>
-  <img src="https://skillicons.dev/icons?i=java,javascript,c,cpp" />
+  <img src="https://skillicons.dev/icons?i=java,javascript,c,cpp,cs,py" />
 </p>
 
 ### Frontend
@@ -59,7 +55,7 @@ Java, Spring Boot, algoritmos e estruturas de dados.
 ### Backend
 
 <p>
-  <img src="https://skillicons.dev/icons?i=nodejs,spring" />
+  <img src="https://skillicons.dev/icons?i=nodejs,spring,dotnet" />
 </p>
 
 ### Desenvolvimento & Ferramentas
@@ -168,12 +164,14 @@ e desenvolvimento web.
 
 <p align="center">
   <img height="165"
-       src="https://github-readme-stats.vercel.app/api?username=diuelmoura&show_icons=true&hide_border=true" />
+       src="https://github-stats-extended.vercel.app/api?username=diuelmoura&show_icons=true&hide_border=true"
+       alt="GitHub Stats" />
 </p>
 
 <p align="center">
   <img height="165"
-       src="https://github-readme-stats.vercel.app/api/top-langs/?username=diuelmoura&layout=compact&hide_border=true" />
+       src="https://github-stats-extended.vercel.app/api/top-langs/?username=diuelmoura&layout=compact&hide_border=true"
+       alt="Top Languages" />
 </p>
 
 ---
