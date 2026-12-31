@@ -168,12 +168,14 @@ e desenvolvimento web.
 
 <p align="center">
   <img height="165"
-       src="https://github-readme-stats.vercel.app/api?username=diuelmoura&show_icons=true&hide_border=true" />
+       src="https://github-stats-extended.vercel.app/api?username=diuelmoura&show_icons=true&hide_border=true"
+       alt="GitHub Stats" />
 </p>
 
 <p align="center">
   <img height="165"
-       src="https://github-readme-stats.vercel.app/api/top-langs/?username=diuelmoura&layout=compact&hide_border=true" />
+       src="https://github-stats-extended.vercel.app/api/top-langs/?username=diuelmoura&layout=compact&hide_border=true"
+       alt="Top Languages" />
 </p>
 
 ---
