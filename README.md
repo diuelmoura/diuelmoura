@@ -73,20 +73,7 @@ Outras experiências:
 
 ## 💼 Experiência profissional
 
-### 📱 Application Team | 2022–2024
-
-Atuação com desenvolvimento e investigação de problemas no ecossistema Android.
-
-- Reprodução e análise de bugs
-- Android Studio
-- ADB e Logcat
-- Análise de logs e CP Crash
-- Angular
-- Node.js
-- Java / Spring Boot
-- Investigação entre aplicação, framework Android e chipset
-
-### 📡 Protocol Team | 2022–2026
+### 📡 Protocol Team | 2024–2026
 
 Atuação com conectividade, requisitos e homologação de novas funcionalidades.
 
@@ -100,6 +87,20 @@ Atuação com conectividade, requisitos e homologação de novas funcionalidades
 - Propagation Checklist
 - Software Release
 - OS Version Update
+
+### 📱 Application Team | 2022–2024
+
+Atuação com desenvolvimento e investigação de problemas no ecossistema Android.
+
+- Reprodução e análise de bugs
+- Android Studio
+- ADB e Logcat
+- Análise de logs e CP Crash
+- Angular e JavaScript
+- Node.js
+- Java / Spring Boot
+- Investigação entre aplicação, framework Android e chipset
+- Linux e CI/CD
 
 ---
 
